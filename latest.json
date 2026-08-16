@@ -1,0 +1,9 @@
+{
+  "$comentario": "Manifesto lido pelo AsaUpdate.exe. A URL crua deste arquivo no branch principal e o unico endereco fixo do canal de atualizacao.",
+  "versao": "0.0.0",
+  "publicado": null,
+  "instalador": null,
+  "sha256": null,
+  "tamanhoBytes": 0,
+  "notas": "Placeholder. Substituido pelo Scripts/publicar-release.ps1 na primeira publicacao real."
+}
