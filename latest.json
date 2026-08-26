@@ -1,9 +1,9 @@
 ﻿{
     "$comentario":  "Gerado por packaging\\publicar-release.ps1. A URL crua deste arquivo no branch principal e o unico endereco fixo do canal.",
-    "versao":  "1.7.0",
-    "publicado":  "2026-08-21",
-    "instalador":  "https://github.com/Arqanderosnsilva3d/ASATOOLS-Releases/releases/download/v1.7.0/ASATOOLS-Setup-1.7.0.exe",
-    "sha256":  "E5FFE6BE112C616BC0D57A606275783DBBCC821C2DCA906447C955E4D2C57BCA",
-    "tamanhoBytes":  11525920,
-    "notas":  "Biblioteca de familias (BLKobjects) muito mais rapida e reorganizada.\n\nDESEMPENHO\n- A biblioteca passa a ser lida uma vez e guardada em cache: abrir deixou de\n  reler tudo do Drive. Medido em 874 familias: 1,7 s para 40 ms.\n- Leitura em paralelo, o que reduz bastante a PRIMEIRA leitura de uma pasta no\n  Google Drive.\n- Grade virtualizada: acabou o botao de carregar mais, e a busca deixou de\n  engasgar a cada tecla digitada.\n- Pastas aninhadas nao sao mais lidas duas vezes.\n\nJANELA\n- Trilha lateral com esticar e retrair (so icone, ou icone com rotulo e\n  contagem), com o estado lembrado entre sessoes.\n- Categorias em DOIS NIVEIS: categorias gerais e, dentro delas, as categorias\n  do Revit. A faixa tem teto de 5 linhas, rolagem propria e alca para esticar.\n- Colecoes: selecione varias familias com Ctrl e clique, e agrupe. E\n  organizacao logica; nenhum arquivo sai do lugar.\n- Da para mover familias entre subcategorias, e subcategorias entre categorias.\n\nINSTALACAO\n- O BlocksTools passa a ser instalado pelo instalador, com o manifesto gerado\n  apontando para a pasta de instalacao."
+    "versao":  "1.7.1",
+    "publicado":  "2026-08-26",
+    "instalador":  "https://github.com/Arqanderosnsilva3d/ASATOOLS-Releases/releases/download/v1.7.1/ASATOOLS-Setup-1.7.1.exe",
+    "sha256":  "16788B7D6C22F4E48BA5283020D260B9A92EB441CE9D7EADAC0C8ADE1DFB1E50",
+    "tamanhoBytes":  11532664,
+    "notas":  "Motor de conversao do SketchUp: instalacao guiada.\n\nO QUE ESTAVA ERRADO\n- Em maquina nova o BlocksTools abria e avisava que faltava o Blender, mandando\n  rodar um script que so existe na maquina de desenvolvimento. Quem leu a\n  mensagem nao tinha como agir.\n\nO QUE MUDOU\n- O instalador leva o provisionador (Provisionar-Blender-Grifo) e cria o atalho\n  Instalar motor SketchUp no Menu Iniciar.\n- Na pagina de tarefas ele oferece baixar o motor na hora (~390 MB). A oferta so\n  aparece para quem escolheu o BlocksTools e ainda nao tem o motor; a\n  atualizacao silenciosa nunca baixa isso sozinha.\n- A janela Importar SketchUp mostra o botao Instalar motor quando falta, e\n  reconfere sozinha quando voce volta para ela.\n- O diagnostico do ASATOOLS informa o estado do motor.\n\nDETALHE TECNICO\n- A extracao passou a usar o tar.exe do Windows: o Expand-Archive do PowerShell\n  5.1 estoura o limite de caminho nos arquivos internos do Blender e falhava no\n  meio. Ficou 8 s no lugar de varios minutos.\n"
 }
