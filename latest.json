@@ -1,9 +1,9 @@
 ﻿{
     "$comentario":  "Gerado por packaging\\publicar-release.ps1. A URL crua deste arquivo no branch principal e o unico endereco fixo do canal.",
-    "versao":  "1.7.2",
+    "versao":  "1.7.3",
     "publicado":  "2026-08-29",
-    "instalador":  "https://github.com/Arqanderosnsilva3d/ASATOOLS-Releases/releases/download/v1.7.2/ASATOOLS-Setup-1.7.2.exe",
-    "sha256":  "7909EC97C96831DD6C4AA4D37743810AFB39CEF6D1B3D4255B22D309063AD704",
-    "tamanhoBytes":  11543736,
-    "notas":  "Textura fiel ao SketchUp no BlocksTools: escala, giro e fase reais por face, e painel de mapeamento estilo UVW Map (largura x altura em mm, proporcao e repeticao por eixo)."
+    "instalador":  "https://github.com/Arqanderosnsilva3d/ASATOOLS-Releases/releases/download/v1.7.3/ASATOOLS-Setup-1.7.3.exe",
+    "sha256":  "0DFE82B7DF95450F9C984C80193427D98EE9C85FD2FBC01A3E14E1E2817B1EDB",
+    "tamanhoBytes":  11552168,
+    "notas":  "Editor de materiais reconstruido: previa em cubo com a textura no tamanho real, Aplicar explicito (nada entra no modelo antes), Atualizar pela selecao viva e biblioteca do escritorio por categoria em pasta configuravel. Vidros e metais viraram materiais da biblioteca."
 }
