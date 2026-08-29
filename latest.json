@@ -1,9 +1,9 @@
 ﻿{
     "$comentario":  "Gerado por packaging\\publicar-release.ps1. A URL crua deste arquivo no branch principal e o unico endereco fixo do canal.",
-    "versao":  "1.7.1",
-    "publicado":  "2026-08-26",
-    "instalador":  "https://github.com/Arqanderosnsilva3d/ASATOOLS-Releases/releases/download/v1.7.1/ASATOOLS-Setup-1.7.1.exe",
-    "sha256":  "16788B7D6C22F4E48BA5283020D260B9A92EB441CE9D7EADAC0C8ADE1DFB1E50",
-    "tamanhoBytes":  11532664,
-    "notas":  "Motor de conversao do SketchUp: instalacao guiada.\n\nO QUE ESTAVA ERRADO\n- Em maquina nova o BlocksTools abria e avisava que faltava o Blender, mandando\n  rodar um script que so existe na maquina de desenvolvimento. Quem leu a\n  mensagem nao tinha como agir.\n\nO QUE MUDOU\n- O instalador leva o provisionador (Provisionar-Blender-Grifo) e cria o atalho\n  Instalar motor SketchUp no Menu Iniciar.\n- Na pagina de tarefas ele oferece baixar o motor na hora (~390 MB). A oferta so\n  aparece para quem escolheu o BlocksTools e ainda nao tem o motor; a\n  atualizacao silenciosa nunca baixa isso sozinha.\n- A janela Importar SketchUp mostra o botao Instalar motor quando falta, e\n  reconfere sozinha quando voce volta para ela.\n- O diagnostico do ASATOOLS informa o estado do motor.\n\nDETALHE TECNICO\n- A extracao passou a usar o tar.exe do Windows: o Expand-Archive do PowerShell\n  5.1 estoura o limite de caminho nos arquivos internos do Blender e falhava no\n  meio. Ficou 8 s no lugar de varios minutos.\n"
+    "versao":  "1.7.2",
+    "publicado":  "2026-08-29",
+    "instalador":  "https://github.com/Arqanderosnsilva3d/ASATOOLS-Releases/releases/download/v1.7.2/ASATOOLS-Setup-1.7.2.exe",
+    "sha256":  "7909EC97C96831DD6C4AA4D37743810AFB39CEF6D1B3D4255B22D309063AD704",
+    "tamanhoBytes":  11543736,
+    "notas":  "Textura fiel ao SketchUp no BlocksTools: escala, giro e fase reais por face, e painel de mapeamento estilo UVW Map (largura x altura em mm, proporcao e repeticao por eixo)."
 }
