@@ -1,9 +1,9 @@
 ﻿{
     "$comentario":  "Gerado por packaging\\publicar-release.ps1. A URL crua deste arquivo no branch principal e o unico endereco fixo do canal.",
-    "versao":  "1.7.3",
-    "publicado":  "2026-08-29",
-    "instalador":  "https://github.com/Arqanderosnsilva3d/ASATOOLS-Releases/releases/download/v1.7.3/ASATOOLS-Setup-1.7.3.exe",
-    "sha256":  "0DFE82B7DF95450F9C984C80193427D98EE9C85FD2FBC01A3E14E1E2817B1EDB",
-    "tamanhoBytes":  11552168,
-    "notas":  "Editor de materiais reconstruido: previa em cubo com a textura no tamanho real, Aplicar explicito (nada entra no modelo antes), Atualizar pela selecao viva e biblioteca do escritorio por categoria em pasta configuravel. Vidros e metais viraram materiais da biblioteca."
+    "versao":  "1.7.4",
+    "publicado":  "2026-09-25",
+    "instalador":  "https://github.com/Arqanderosnsilva3d/ASATOOLS-Releases/releases/download/v1.7.4/ASATOOLS-Setup-1.7.4.exe",
+    "sha256":  "30EF58849FC1584AA5949B634E33F16C71112EE98D6C669C8928D14E1D60F4A0",
+    "tamanhoBytes":  11569304,
+    "notas":  "BlocksTools: categorias Portas, Janelas, Estacionamento, Dispositivos audiovisuais e Sinalizacao (Letreiros) no importador SketchUp; familia e texturas salvas juntas na pasta de destino. McpServerAsa: perfil enxuto para IA local."
 }
