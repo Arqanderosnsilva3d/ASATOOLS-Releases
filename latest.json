@@ -1,9 +1,9 @@
 ﻿{
     "$comentario":  "Gerado por packaging\\publicar-release.ps1. A URL crua deste arquivo no branch principal e o unico endereco fixo do canal.",
-    "versao":  "1.7.5",
+    "versao":  "1.7.6",
     "publicado":  "2026-12-17",
-    "instalador":  "https://github.com/Arqanderosnsilva3d/ASATOOLS-Releases/releases/download/v1.7.5/ASATOOLS-Setup-1.7.5.exe",
-    "sha256":  "1292A62013DD04DE8DEB0BCD9407B676DF912CA5911190E8BE5BFF17E11BB9B4",
-    "tamanhoBytes":  11573408,
-    "notas":  "Novo botao Chamadas 90 graus no painel Cotas do ASATOOLS: ajusta as chamadas das notas de texto em 3 posicoes (vertical, 45 graus e horizontal) com o trecho do texto sempre reto."
+    "instalador":  "https://github.com/Arqanderosnsilva3d/ASATOOLS-Releases/releases/download/v1.7.6/ASATOOLS-Setup-1.7.6.exe",
+    "sha256":  "ACD9901CE8F3C893122B582CD9153583AFA8ABB0A084785B1FD68A896774595E",
+    "tamanhoBytes":  11578480,
+    "notas":  "Chamadas 90 graus agora ajusta todo tipo de chamada (nota, tag de elemento, tag de material, keynote, tag de ambiente e cota de nivel), funciona com a vista selecionada na folha e, sem selecao, pergunta se ajusta todas as chamadas da vista."
 }
